@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>NutriCheck AI - Health Assessment</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<script>
+
+function showMessage(){
+alert("No data found. Model training and dataset connection will be added in the next stage.");
+}
+
+</script>
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<h2 class="logo">🩺 NutriCheck AI</h2>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="#">Health Check</a></li>
+</ul>
+
+</nav>
+
+<div class="form-container">
+
+<div class="form-box">
+
+<h2>Health Assessment</h2>
+
+<form onsubmit="showMessage(); return false;">
+
+<label>Age</label> <input type="number" placeholder="Enter your age">
+
+<label>Gender</label> <select>
+
+<option>Male</option>
+<option>Female</option>
+</select>
+
+<label>Diet Type</label> <select>
+
+<option>Vegetarian</option>
+<option>Non-Vegetarian</option>
+</select>
+
+<label>Select Symptoms</label>
+
+<div class="symptoms">
+
+<label><input type="checkbox"> Fatigue</label> <label><input type="checkbox"> Bone Pain</label> <label><input type="checkbox"> Muscle Weakness</label> <label><input type="checkbox"> Tingling Sensation</label> <label><input type="checkbox"> Dizziness</label> <label><input type="checkbox"> Pale Skin</label>
+
+</div>
+
+<label>Energy Level</label>
+
+<select>
+<option>Low</option>
+<option>Medium</option>
+<option>High</option>
+</select>
+
+<label>Sleep Quality</label>
+
+<select>
+<option>Poor</option>
+<option>Average</option>
+<option>Good</option>
+</select>
+
+<button type="submit">Analyze Health</button>
+
+</form>
+
+</div>
+
+</div>
+
+</body>
+
+</html>
