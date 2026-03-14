@@ -1,0 +1,68 @@
+2"}
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>NutriCheck AI - Sign Up</title>
+<link rel="stylesheet" href="style.css">
+
+<script>
+
+function signupUser(){
+
+let email=document.getElementById("email").value;
+let password=document.getElementById("password").value;
+
+localStorage.setItem("email",email);
+localStorage.setItem("password",password);
+
+alert("Account Created Successfully");
+
+window.location.href="login.html";
+
+return false;
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div class="auth-container">
+
+<div class="auth-image">
+
+<h1>NutriCheck AI</h1>
+
+<p>AI Based Healthcare System</p>
+
+<img src="https://cdn-icons-png.flaticon.com/512/3774/3774299.png">
+
+</div>
+
+<div class="auth-form">
+
+<h2>Create Account</h2>
+
+<form onsubmit="return signupUser()">
+
+<label>Email</label>
+<input type="email" id="email" required>
+
+<label>Password</label>
+<input type="password" id="password" required>
+
+<button type="submit">Sign Up</button>
+
+</form>
+
+</div>
+
+</div>
+
+</body>
+
+</ht

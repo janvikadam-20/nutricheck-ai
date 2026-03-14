@@ -233,3 +233,62 @@ transform:translateY(-40px);
 transform:translateY(0);
 }
 }
+001"}
+.auth-container{
+display:flex;
+height:100vh;
+font-family:Poppins;
+}
+
+.auth-image{
+flex:1;
+background:linear-gradient(135deg,#6a8cff,#7ef0ff);
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+color:white;
+text-align:center;
+padding:40px;
+}
+
+.auth-image img{
+width:200px;
+margin-top:20px;
+}
+
+.auth-form{
+flex:1;
+display:flex;
+flex-direction:column;
+justify-content:center;
+padding:60px;
+background:white;
+}
+
+.auth-form h2{
+margin-bottom:20px;
+}
+
+.auth-form input{
+padding:12px;
+margin-top:8px;
+margin-bottom:15px;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+.auth-form button{
+padding:12px;
+background:#6a8cff;
+color:white;
+border:none;
+border-radius:6px;
+font-size:16px;
+cursor:pointer;
+}
+
+.auth-form a{
+color:#6a8cff;
+text-decoration:none;
+font-weight:5

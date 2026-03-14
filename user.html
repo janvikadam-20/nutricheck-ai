@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-
 <html>
 
 <head>
@@ -8,12 +7,79 @@
 
 <link rel="stylesheet" href="style.css">
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+
+body{
+font-family:Arial;
+background:linear-gradient(135deg,#c7eaff,#e9f7ff);
+margin:0;
+padding:0;
+}
+
+.form-container{
+display:flex;
+justify-content:center;
+align-items:center;
+padding:40px;
+}
+
+.form-card{
+background:white;
+padding:40px;
+border-radius:12px;
+width:600px;
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+.form-card h2{
+text-align:center;
+margin-bottom:25px;
+}
+
+.form-group{
+display:flex;
+flex-direction:column;
+margin-bottom:15px;
+}
+
+.form-group label{
+margin-bottom:5px;
+font-weight:500;
+}
+
+.form-group input,
+.form-group select{
+padding:10px;
+border-radius:6px;
+border:1px solid #ccc;
+font-size:14px;
+}
+
+button{
+margin-top:20px;
+padding:12px;
+background:#4c8bf5;
+color:white;
+border:none;
+border-radius:8px;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#3a72cc;
+}
+
+</style>
 
 <script>
 
-function showMessage(){
-alert("No data found. Model training and dataset connection will be added in the next stage.");
+function submitAssessment(){
+
+alert("Health Assessment Submitted. AI analysis will be available once dataset is connected.");
+
+return false;
+
 }
 
 </script>
@@ -22,64 +88,172 @@ alert("No data found. Model training and dataset connection will be added in the
 
 <body>
 
-<nav class="navbar">
-
-<h2 class="logo">🩺 NutriCheck AI</h2>
-
-<ul>
-<li><a href="index.html">Home</a></li>
-<li><a href="#">Health Check</a></li>
-</ul>
-
-</nav>
-
 <div class="form-container">
 
-<div class="form-box">
+<div class="form-card">
 
 <h2>Health Assessment</h2>
 
-<form onsubmit="showMessage(); return false;">
+<form onsubmit="return submitAssessment()">
 
-<label>Age</label> <input type="number" placeholder="Enter your age">
-
-<label>Gender</label> <select>
-
-<option>Male</option>
-<option>Female</option>
-</select>
-
-<label>Diet Type</label> <select>
-
-<option>Vegetarian</option>
-<option>Non-Vegetarian</option>
-</select>
-
-<label>Select Symptoms</label>
-
-<div class="symptoms">
-
-<label><input type="checkbox"> Fatigue</label> <label><input type="checkbox"> Bone Pain</label> <label><input type="checkbox"> Muscle Weakness</label> <label><input type="checkbox"> Tingling Sensation</label> <label><input type="checkbox"> Dizziness</label> <label><input type="checkbox"> Pale Skin</label>
-
+<div class="form-group">
+<label>Age</label>
+<input type="number" required>
 </div>
 
-<label>Energy Level</label>
-
-<select>
-<option>Low</option>
-<option>Medium</option>
-<option>High</option>
+<div class="form-group">
+<label>Gender</label>
+<select required>
+<option value="">Select</option>
+<option>Male</option>
+<option>Female</option>
+<option>Other</option>
 </select>
+</div>
 
-<label>Sleep Quality</label>
-
-<select>
-<option>Poor</option>
-<option>Average</option>
-<option>Good</option>
+<div class="form-group">
+<label>Diet Type</label>
+<select required>
+<option value="">Select</option>
+<option>Vegetarian</option>
+<option>Non Vegetarian</option>
+<option>Vegan</option>
 </select>
+</div>
 
-<button type="submit">Analyze Health</button>
+<div class="form-group">
+<label>Main Symptom</label>
+<select required>
+<option value="">Select</option>
+<option>Fatigue</option>
+<option>Pale Skin</option>
+<option>Bone Pain</option>
+<option>Hair Loss</option>
+<option>Muscle Weakness</option>
+<option>Dizziness</option>
+</select>
+</div>
+
+<div class="form-group">
+<label>Energy Level (1-5)</label>
+<select required>
+<option value="">Select</option>
+<option>1</option>
+<option>2</option>
+<option>3</option>
+<option>4</option>
+<option>5</option>
+</select>
+</div>
+
+<div class="form-group">
+<label>Bone Pain Severity (1-5)</label>
+<select required>
+<option value="">Select</option>
+<option>1</option>
+<option>2</option>
+<option>3</option>
+<option>4</option>
+<option>5</option>
+</select>
+</div>
+
+<div class="form-group">
+<label>Muscle Weakness Level (1-5)</label>
+<select required>
+<option value="">Select</option>
+<option>1</option>
+<option>2</option>
+<option>3</option>
+<option>4</option>
+<option>5</option>
+</select>
+</div>
+
+<div class="form-group">
+<label>Hair Fall Severity (1-5)</label>
+<select required>
+<option value="">Select</option>
+<option>1</option>
+<option>2</option>
+<option>3</option>
+<option>4</option>
+<option>5</option>
+</select>
+</div>
+
+<div class="form-group">
+<label>Daily Sun Exposure</label>
+<select required>
+<option value="">Select</option>
+<option>Less than 10 minutes</option>
+<option>10 - 20 minutes</option>
+<option>20 - 30 minutes</option>
+<option>More than 30 minutes</option>
+</select>
+</div>
+
+<div class="form-group">
+<label>Sleep Quality (1-5)</label>
+<select required>
+<option value="">Select</option>
+<option>1</option>
+<option>2</option>
+<option>3</option>
+<option>4</option>
+<option>5</option>
+</select>
+</div>
+
+<div class="form-group">
+<label>Concentration Level (1-5)</label>
+<select required>
+<option value="">Select</option>
+<option>1</option>
+<option>2</option>
+<option>3</option>
+<option>4</option>
+<option>5</option>
+</select>
+</div>
+
+<div class="form-group">
+<label>Appetite Loss (1-5)</label>
+<select required>
+<option value="">Select</option>
+<option>1</option>
+<option>2</option>
+<option>3</option>
+<option>4</option>
+<option>5</option>
+</select>
+</div>
+
+<div class="form-group">
+<label>Nail Brittleness (1-5)</label>
+<select required>
+<option value="">Select</option>
+<option>1</option>
+<option>2</option>
+<option>3</option>
+<option>4</option>
+<option>5</option>
+</select>
+</div>
+
+<div class="form-group">
+<label>Dizziness Frequency (1-5)</label>
+<select required>
+<option value="">Select</option>
+<option>1</option>
+<option>2</option>
+<option>3</option>
+<option>4</option>
+<option>5</option>
+</select>
+</div>
+
+<button type="submit">Submit Assessment</button>
 
 </form>
 
